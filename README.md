@@ -1,6 +1,6 @@
 # Uno Cockpit 🚗
 
-An [Uno Platform](https://platform.uno) 7.0 WebAssembly app that turns your car's touchscreen browser into a sensor-powered cockpit. It's written in C# and XAML, rendered with Skia, and talks to the browser's sensors through Uno's WinRT APIs and a small JavaScript bridge.
+An [Uno Platform](https://platform.uno) 7.2 WebAssembly app that turns your car's touchscreen browser into a sensor-powered cockpit. It's written in C# and XAML, rendered with Skia, and talks to the browser's sensors through Uno's WinRT APIs and a small JavaScript bridge.
 
 **Try it in your car:** `martinzikmund.github.io/UnoCockpit`
 
@@ -54,7 +54,7 @@ No GPS? If location is denied or unavailable (say, on your laptop), the app play
 ## How it's built
 
 ```
-UnoCockpit.Core/        plain net10.0: all logic + view models (CommunityToolkit.Mvvm), unit tested
+UnoCockpit.Core/        plain net11.0: all logic + view models (CommunityToolkit.Mvvm), unit tested
   Geo/ Motion/ Sun/       trip math, G-force estimator, park detector, NOAA sunrise/sunset
   Game/ Demo/ Sensors/    game rules, demo drive, sensor contracts, browser JSON parsing
   ViewModels/             one per mini-app + the shell
@@ -70,12 +70,12 @@ Design and plan: [`docs/superpowers/specs`](docs/superpowers/specs) and [`docs/s
 
 ## Run it locally
 
-Requirements: .NET 10 SDK and the `wasm-tools` workload (`dotnet workload install wasm-tools`).
+Requirements: .NET 11 SDK and the `wasm-tools` workload (`dotnet workload install wasm-tools`).
 
 ```bash
 dotnet test UnoCockpit.Core.Tests
-dotnet run --project UnoCockpit -f net10.0-browserwasm   # http://localhost:5000
-dotnet run --project UnoCockpit -f net10.0-desktop       # demo drive, keyboard controls
+dotnet run --project UnoCockpit -f net11.0-browserwasm   # http://localhost:5000
+dotnet run --project UnoCockpit -f net11.0-desktop       # demo drive, keyboard controls
 ```
 
 Keyboard: ← → (or A/D) steer, Space starts the game.

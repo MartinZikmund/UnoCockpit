@@ -19,7 +19,7 @@
       "server": {
         "runtimeExecutable": "dotnet",
         "program": "run",
-        "args": ["--no-build","-f","net10.0-browserwasm","--launch-profile", "UnoCockpit (WebAssembly)"],
+        "args": ["--no-build","-f","net11.0-browserwasm","--launch-profile", "UnoCockpit (WebAssembly)"],
         "outputCapture": "std",
         "timeout": 30000,
         "cwd": "${workspaceFolder}/UnoCockpit"
@@ -40,7 +40,7 @@
       "server": {
         "runtimeExecutable": "dotnet",
         "program": "run",
-        "args": ["--no-build","-f","net10.0-browserwasm","--launch-profile", "UnoCockpit (WebAssembly)"],
+        "args": ["--no-build","-f","net11.0-browserwasm","--launch-profile", "UnoCockpit (WebAssembly)"],
         "outputCapture": "std",
         "timeout": 30000,
         "cwd": "${workspaceFolder}/UnoCockpit"
@@ -55,7 +55,7 @@
       "request": "launch",
       "preLaunchTask": "build-desktop",
       // If you have changed target frameworks, make sure to update the program path.
-      "program": "${workspaceFolder}/UnoCockpit/bin/Debug/net10.0-desktop/UnoCockpit.dll",
+      "program": "${workspaceFolder}/UnoCockpit/bin/Debug/net11.0-desktop/UnoCockpit.dll",
       "args": [],
       "launchSettingsProfile": "UnoCockpit (Desktop)",
       "env": {
